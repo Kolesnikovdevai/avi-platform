@@ -1,7 +1,7 @@
 name: avitopulse-local
 services:
   db:
-    image: postgres:18.6
+    image: postgres:19.0
     environment:
       POSTGRES_DB: avitopulse
       POSTGRES_USER: postgres
